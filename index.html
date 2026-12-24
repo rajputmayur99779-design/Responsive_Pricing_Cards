@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare simple, flexible plans for your next big idea.">
+  <title>Orbit — Plans that grow with you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Orbit home"><span class="brand-mark">◒</span> orbit<span class="brand-dot">.</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#plans">Plans</a><a href="#features">Features</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="#plans">Get started <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="plans">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> SIMPLE, TRANSPARENT PRICING</div>
+      <h1>Plans that grow<br>with <span>your ambition.</span></h1>
+      <p class="hero-copy">Everything you need to do your best work. Start small, think big, and scale when you're ready.</p>
+
+      <div class="billing-control" role="group" aria-label="Choose billing period">
+        <button class="billing-button active" id="monthly" type="button" aria-pressed="true">Monthly</button>
+        <button class="billing-button" id="yearly" type="button" aria-pressed="false">Yearly <span class="save-pill">Save 20%</span></button>
+      </div>
+      <p class="billing-note" id="billing-note">Billed monthly. Cancel anytime.</p>
+
+      <div class="pricing-grid" id="pricing-grid">
+        <article class="price-card" data-plan="starter">
+          <div class="card-top">
+            <div class="plan-icon starter-icon">✳</div>
+            <h2>Starter</h2>
+            <p class="plan-description">A fresh start for your next idea.</p>
+            <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="499" data-yearly="4,790">499</span></div>
+            <div class="price-unit">per month</div>
+            <p class="annual-hint">₹4,790 billed yearly</p>
+            <button class="plan-button button-light choose-plan" type="button" data-plan="Starter">Start for free <span>↗</span></button>
+          </div>
+          <div class="card-divider"></div>
+          <p class="included-label">WHAT'S INCLUDED</p>
+          <ul class="feature-list">
+            <li><span>✓</span> 1 workspace</li><li><span>✓</span> Up to 3 projects</li>
+            <li><span>✓</span> Essential analytics</li><li><span>✓</span> 5 GB secure storage</li>
+            <li><span>✓</span> Community support</li>
+          </ul>
+        </article>
+
+        <article class="price-card popular-card" data-plan="pro">
+          <div class="popular-ribbon">MOST POPULAR</div>
+          <div class="card-top">
+            <div class="plan-icon pro-icon">✦</div>
+            <h2>Pro</h2>
+            <p class="plan-description">More power for work that matters.</p>
+            <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="999" data-yearly="9,590">999</span></div>
+            <div class="price-unit">per month</div>
+            <p class="annual-hint">₹9,590 billed yearly</p>
+            <button class="plan-button button-dark choose-plan" type="button" data-plan="Pro">Choose Pro <span>↗</span></button>
+          </div>
+          <div class="card-divider"></div>
+          <p class="included-label">EVERYTHING IN STARTER, PLUS</p>
+          <ul class="feature-list">
+            <li><span>✓</span> Unlimited projects</li><li><span>✓</span> Advanced analytics</li>
+            <li><span>✓</span> 50 GB secure storage</li><li><span>✓</span> Team collaboration</li>
+            <li><span>✓</span> Priority email support</li>
+          </ul>
+        </article>
+
+        <article class="price-card" data-plan="team">
+          <div class="card-top">
+            <div class="plan-icon team-icon">⌘</div>
+            <h2>Team</h2>
+            <p class="plan-description">Bring your people and ideas together.</p>
+            <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="1,999" data-yearly="19,190">1,999</span></div>
+            <div class="price-unit">per month</div>
+            <p class="annual-hint">₹19,190 billed yearly</p>
+            <button class="plan-button button-light choose-plan" type="button" data-plan="Team">Talk to us <span>↗</span></button>
+          </div>
+          <div class="card-divider"></div>
+          <p class="included-label">EVERYTHING IN PRO, PLUS</p>
+          <ul class="feature-list">
+            <li><span>✓</span> Unlimited team members</li><li><span>✓</span> Shared team workspaces</li>
+            <li><span>✓</span> 500 GB secure storage</li><li><span>✓</span> Roles & permissions</li>
+            <li><span>✓</span> Dedicated support</li>
+          </ul>
+        </article>
+      </div>
+      <p class="trust-line"><span>✦</span> No hidden fees. No awkward surprises. Just room to grow.</p>
+    </section>
+
+    <section class="feature-strip" id="features">
+      <div><span class="strip-icon">↗</span><h3>Made to scale</h3><p>Move up a plan whenever your team is ready.</p></div>
+      <div><span class="strip-icon">◈</span><h3>Secure by design</h3><p>Your work stays protected at every step.</p></div>
+      <div><span class="strip-icon">♡</span><h3>Here to help</h3><p>Real support when you need a hand.</p></div>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="faq-heading"><div class="eyebrow">GOOD TO KNOW</div><h2>A few things<br>you might wonder.</h2></div>
+      <div class="faq-list">
+        <details><summary>Can I change my plan later?<span>＋</span></summary><p>Absolutely. You can upgrade or downgrade whenever your needs change.</p></details>
+        <details><summary>What happens when I switch to yearly?<span>＋</span></summary><p>You'll be billed once per year at the discounted yearly price shown above.</p></details>
+        <details><summary>Can I cancel at any time?<span>＋</span></summary><p>Yes. There are no long-term commitments or cancellation penalties.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="plan-dialog" id="plan-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Close dialog">×</button>
+    <div class="dialog-check">✓</div>
+    <p class="eyebrow">GREAT CHOICE</p>
+    <h2 id="dialog-title">You selected the <span id="selected-plan">Pro</span> plan.</h2>
+    <p class="dialog-copy">This is a front-end demo, so no payment or account will be created. Your selected plan is ready to review.</p>
+    <button class="dialog-ok" id="dialog-ok" type="button">Got it</button>
+  </dialog>
+
+  <footer class="site-footer"><a class="brand" href="#"><span class="brand-mark">◒</span> orbit<span class="brand-dot">.</span></a><p>Make room for what’s next.</p><span>© 2026 Orbit. Demo project.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
